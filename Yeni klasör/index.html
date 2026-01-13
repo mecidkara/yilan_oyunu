@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yılan Operasyonu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+    <div id="menu" class="overlay">
+        <h1>YILAN OPERASYONU</h1>
+        <div class="stats-bar">
+            💰 Bakiyen: <span id="balance">0</span>
+        </div>
+        <button onclick="startGame()">OYNA</button><br>
+        <button onclick="showMarket()">MARKET / KOSTÜMLER</button>
+    </div>
+
+    <div id="market" class="overlay" style="display:none;">
+        <h2>DÜKKAN</h2>
+        <p>Elma yedikçe altın kazan!</p>
+        <div class="skin-list">
+            <div class="skin-item" onclick="selectSkin('lime', 0)">
+                <div class="preview" style="background: lime;"></div>
+                <span>Klasik<br><b>Bedava</b></span>
+            </div>
+            <div class="skin-item" onclick="selectSkin('orange', 50)">
+                <div class="preview" style="background: orange;"></div>
+                <span>Muz<br><b>50 💰</b></span>
+            </div>
+            <div class="skin-item" onclick="selectSkin('red', 100)">
+                <div class="preview" style="background: red;"></div>
+                <span>Karpuz<br><b>100 💰</b></span>
+            </div>
+        </div>
+        <button onclick="showMenu()" class="btn-back">GERİ DÖN</button>
+    </div>
+
+    <div id="game-ui" style="display:none;">
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div id="score">Skor: 0</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

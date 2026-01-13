@@ -1,0 +1,91 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.game-wrapper {
+    position: relative;
+    text-align: center;
+}
+
+.overlay {
+    background: rgba(20, 20, 20, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    border: 3px solid #444;
+    box-shadow: 0 0 30px rgba(0,0,0,0.7);
+    min-width: 350px;
+}
+
+h1 { color: #2ecc71; margin-bottom: 10px; }
+
+.stats-bar {
+    background: #333;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #f1c40f;
+}
+
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 250px;
+}
+
+button:hover { background: #2ecc71; transform: scale(1.05); }
+
+.btn-back { background: #c0392b; }
+.btn-back:hover { background: #e74c3c; }
+
+.skin-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.skin-item {
+    background: #2c3e50;
+    border: 2px solid #555;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 12px;
+    width: 100px;
+}
+
+.skin-item:hover { border-color: #f1c40f; }
+
+.preview {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 10px;
+    border-radius: 8px;
+}
+
+canvas {
+    border: 10px solid #333;
+    background-color: #000;
+    border-radius: 5px;
+}
+
+#score {
+    font-size: 28px;
+    margin-top: 15px;
+}
